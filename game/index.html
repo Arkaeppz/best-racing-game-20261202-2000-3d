@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>VOLTA GP 3D — Coastal Chase-Cam Racing</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1420; }
+  canvas { display: block; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<p id="status" role="status" aria-live="polite">VOLTA GP 3D: chase-cam racing on the Volta Coastal Circuit. Arrows or WASD drive, Space drifts, 3 laps against 7 rivals.</p>
+<script src="./vendor/three.min.js"></script>
+<script src="./src/config.js"></script>
+<script src="./src/random.js"></script>
+<script src="./src/track.js"></script>
+<script src="./src/world.js"></script>
+<script src="./src/props.js"></script>
+<script src="./src/cars.js"></script>
+<script src="./src/race.js"></script>
+<script src="./src/effects.js"></script>
+<script src="./src/hud.js"></script>
+<script src="./src/camera.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
